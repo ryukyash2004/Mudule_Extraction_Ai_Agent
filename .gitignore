@@ -1,0 +1,39 @@
+# Environment files
+.env
+.env.local
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Distribution/build
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Streamlit and runtime
+.streamlit/
+run.log
+logs/
+*.log
+
+# Test and coverage
+.pytest_cache/
+.coverage
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+
+# Misc
+*.bak
+*.swp
