@@ -158,7 +158,3 @@ After running the agent on a docs site, the final JSON returned looks like:
   ]
 }
 ```
-
----
-
-If you want, I can add unit tests (mocked LLMs), a small example set of docs for a smoke test, or an automated GitHub Actions workflow — which would you like me to do next?
